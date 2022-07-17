@@ -40,7 +40,7 @@
 35) Typical questions on Generics.
 36) Explain what are the new features which got added from JDK 8 to 17?
 
-# Questions on unit testing  
+# Unit testing  
 
 1) What is the difference between mock and spy?
 2) How to mock private and static methods.
