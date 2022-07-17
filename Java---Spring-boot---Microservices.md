@@ -52,6 +52,8 @@
 35) Typical questions on Generics.
 36) Explain what are the new features which got added from JDK 8 to 17?
 
+< W.I.P.>
+
 # Unit testing  
 
 1) What is the difference between mock and spy?
@@ -60,8 +62,7 @@
 4) How to verify exceptions thrown and assert error code / error description.
 5) Explain how to write unit tests for rest controllers. / REST service.
 
-
- < T.B.D.>
+< W.I.P.>
 
 # Spring boot 
 
@@ -86,6 +87,8 @@
 18) How to write named queries in spring data jpa?
 19) Explain n+1 problem in Hibernate.
 
+< W.I.P.>
+
 # Microservices 
 
 1) Explain the need for microservices design pattern? Objectives to achieve with this pattern?
@@ -103,6 +106,8 @@
 13) How microservices communicate with each other? Options? Explain Feighn client vs Rest template . Explain option of Rabbit MQ / Kafka???
 14) Explain 12 factor app?
 
+< W.I.P.>
+
 # Dev-Ops
 
 1) Explain the deployment model of microservices?
@@ -118,6 +123,8 @@
 11) Explain docker commands? Example - docker ps etc.
 12) Explain what is a container registry. What is a docker hub?
 
+< W.I.P.>
+
 # CI-CD Pipeline 
 
 1) Explain the design of typical CI-CD pipeline for spring boot microservices. Options available? And its comparison?
@@ -125,6 +132,10 @@
 2) Explain all the quality gates for the CI / CD pipeline. Exmaple - Sonar , security scans etc.
 3) Explain configurations for creating end to end CI-CD pipeline?
 
+< W.I.P.>
+
 # Practice problems 
 
 1) Problems using int stream, double stream , long stream. Integer manipulations using stream.  
+
+< W.I.P.>
