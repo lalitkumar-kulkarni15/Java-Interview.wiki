@@ -7,6 +7,7 @@
 5) Javascript by Akshay Saini - https://www.youtube.com/c/akshaymarch7/videos
 6) Javascript by Maximillian - https://www.youtube.com/c/Academind/videos
 7) AWS Cloud by Stephane Marek - https://www.youtube.com/c/StephaneMaarek/videos
+8) Data structures and Algorithms - https://leetcode.com/
 
 #  Core Java
 
