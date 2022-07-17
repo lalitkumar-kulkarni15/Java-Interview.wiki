@@ -1,4 +1,4 @@
-# - Core Java
+#  Core Java
 
 1) List down all the features that were added in the major version 1.8
 2) Explain what functional interfaces are? Why were functional interfaces introduced?
@@ -40,7 +40,7 @@
 35) Typical questions on Generics.
 36) Explain what are the new features which got added from JDK 8 to 17?
 
-# Questions on unit testing - 
+# Questions on unit testing  
 
 1) What is the difference between mock and spy?
 2) How to mock private and static methods.
@@ -51,7 +51,7 @@
 
  < T.B.D.>
 
-# Spring boot - 
+# Spring boot 
 
 1) How to change the default server in spring boot? ( For excluding tomcat and using any other server ) 
 2) Explain the design of centralized exception handlers in spring for REST API. ( Global exception handler ) 
@@ -74,7 +74,7 @@
 18) How to write named queries in spring data jpa?
 19) Explain n+1 problem in Hibernate.
 
-# Microservices - 
+# Microservices 
 
 1) Explain the need for microservices design pattern? Objectives to achieve with this pattern?
 2) Advantages and disadvantages of microservices?
@@ -106,13 +106,13 @@
 11) Explain docker commands? Example - docker ps etc.
 12) Explain what is a container registry. What is a docker hub?
 
-# CI-CD Pipeline - 
+# CI-CD Pipeline 
 
 1) Explain the design of typical CI-CD pipeline for spring boot microservices. Options available? And its comparison?
    Exmaple - Jenkins / Git Lab. Advantages / Disadvantages?
 2) Explain all the quality gates for the CI / CD pipeline. Exmaple - Sonar , security scans etc.
 3) Explain configurations for creating end to end CI-CD pipeline?
 
-# Practice problems - 
+# Practice problems 
 
 1) Problems using int stream, double stream , long stream. Integer manipulations using stream.  
