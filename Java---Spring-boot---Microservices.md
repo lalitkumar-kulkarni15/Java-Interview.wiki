@@ -1,3 +1,11 @@
+# Preparation material links - 
+
+1) Amigos code - https://www.youtube.com/c/amigoscode/videos
+2) Java Brains - https://www.youtube.com/c/JavaBrainsChannel/videos
+3) In 28 minutes - https://www.youtube.com/user/rithustutorials/videos
+4) Javascript by Akshay Saini - https://www.youtube.com/c/akshaymarch7/videos
+5) AWS Cloud by Stephane Marek - https://www.youtube.com/c/StephaneMaarek/videos
+
 #  Core Java
 
 1) List down all the features that were added in the major version 1.8
