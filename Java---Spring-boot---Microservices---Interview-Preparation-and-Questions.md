@@ -1,4 +1,4 @@
-- Core Java
+- # Core Java
 
 1) List down all the features that were added in the major version 1.8
 2) Explain what functional interfaces are? Why were functional interfaces introduced?
@@ -13,9 +13,9 @@
 8) Explain how streams work? What are intermediate and terminal operations?
 9) Explain difference between Map and Flat map in streams?
 10) Explain the usage of Optional ? 
-11) Explain all the collection API improovements in 1.8?
-12) Explain all the concurrency API improovements in 1.8?
-13) Explain all the Java IO improovements in 1.8?
+11) Explain all the collection API improvements in 1.8?
+12) Explain all the concurrency API improvements in 1.8?
+13) Explain all the Java IO improvements in 1.8?
 14) Explain usage and application of parallel stream?
 15) Explain the usage and application of spliterator? When spliterator should be used w.r.t. data volumes?
 16) Explain jvm memory model modifications in 1.8. Example - Permgen space.
@@ -29,7 +29,7 @@
 24) Explain callable future.
 25) Explain JVM architecture and memory model.
 26) Explain the difference between JDK, JRE, and JVM.
-27) Explain types of classloaders and how the class is loaded in the memory?
+27) Explain types of class loaders and how the class is loaded in the memory?
 28) Explain the concept of immutability? How to create custom immutable objects?
 29) ** All typical questions related to collections ** 
 30) How to sort an arraylist based on 2 parameters using Stream.
@@ -40,7 +40,7 @@
 35) Typical questions on Generics.
 36) Explain what are the new features which got added from JDK 8 to 17?
 
-Questions on unit testing - 
+# Questions on unit testing - 
 
 1) What is the difference between mock and spy?
 2) How to mock private and static methods.
@@ -51,7 +51,7 @@ Questions on unit testing -
 
  < T.B.D.>
 
-Spring boot - 
+# Spring boot - 
 
 1) How to change the default server in spring boot? ( For excluding tomcat and using any other server ) 
 2) Explain the design of centralized exception handlers in spring for REST API. ( Global exception handler ) 
@@ -74,7 +74,7 @@ Spring boot -
 18) How to write named queries in spring data jpa?
 19) Explain n+1 problem in Hibernate.
 
-Microservices - 
+# Microservices - 
 
 1) Explain the need for microservices design pattern? Objectives to achieve with this pattern?
 2) Advantages and disadvantages of microservices?
@@ -91,7 +91,7 @@ Microservices -
 13) How microservices communicate with each other? Options? Explain Feighn client vs Rest template . Explain option of Rabbit MQ / Kafka???
 14) Explain 12 factor app?
 
-Dev-Ops
+# Dev-Ops
 
 1) Explain the deployment model of microservices?
 2) Explain various PASS solution options for deployment of microservices . Example - OpenShift, Pivotal cloud foundry.
@@ -106,13 +106,13 @@ Dev-Ops
 11) Explain docker commands? Example - docker ps etc.
 12) Explain what is a container registry. What is a docker hub?
 
-CI-CD Pipeline - 
+# CI-CD Pipeline - 
 
 1) Explain the design of typical CI-CD pipeline for spring boot microservices. Options available? And its comparison?
    Exmaple - Jenkins / Git Lab. Advantages / Disadvantages?
 2) Explain all the quality gates for the CI / CD pipeline. Exmaple - Sonar , security scans etc.
 3) Explain configurations for creating end to end CI-CD pipeline?
 
-Practice problems - 
+# Practice problems - 
 
 1) Problems using int stream, double stream , long stream. Integer manipulations using stream.  
