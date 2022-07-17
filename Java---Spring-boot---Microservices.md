@@ -1,11 +1,12 @@
 # Preparation material links - 
 
 1) Amigos code - https://www.youtube.com/c/amigoscode/videos
-2) Java Brains - https://www.youtube.com/c/JavaBrainsChannel/videos
-3) In 28 minutes - https://www.youtube.com/user/rithustutorials/videos
-4) Javascript by Akshay Saini - https://www.youtube.com/c/akshaymarch7/videos
-5) Javascript by Maximillian - https://www.youtube.com/c/Academind/videos
-6) AWS Cloud by Stephane Marek - https://www.youtube.com/c/StephaneMaarek/videos
+2) Tech Primers - https://www.youtube.com/c/TechPrimers/videos
+3) Java Brains - https://www.youtube.com/c/JavaBrainsChannel/videos
+4) In 28 minutes - https://www.youtube.com/user/rithustutorials/videos
+5) Javascript by Akshay Saini - https://www.youtube.com/c/akshaymarch7/videos
+6) Javascript by Maximillian - https://www.youtube.com/c/Academind/videos
+7) AWS Cloud by Stephane Marek - https://www.youtube.com/c/StephaneMaarek/videos
 
 #  Core Java
 
